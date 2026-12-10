@@ -1596,6 +1596,11 @@
     first_name: Kevin
     institution: UCSD
 
+  - last_name: Monadjemi
+    first_name: Shayan
+    institution: Oak Ridge National Laboratory
+    link: https://monadjemi.me
+
 
 - country: Vietnam
   entries:
