@@ -616,3 +616,8 @@
       Storage: ["Local", "Shared", "Distributed"]
     metadata: ["Provenance", "Monitoring"]
     extensions: ["Plugins", "HPC Execution", "Container/Cloud Support"]
+
+- type: github
+  organization: UFFeScience
+  repository: akoflow
+  metadata: .wci.yml
