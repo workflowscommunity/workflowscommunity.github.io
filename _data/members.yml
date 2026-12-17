@@ -458,6 +458,17 @@
     institution: Forschungszentrum Juelich
     link: https://sanjay.srikakulam.de/
 
+  - last_name: Lamprecht
+    first_name: Anna-Lena
+    institution: University of Potsdam
+    link: https://www.uni-potsdam.de/en/cs-se/team/prof-dr-anna-lena-lamprecht
+
+  - last_name: Bala
+    first_name: Saimir
+    institution: Hasso Plattner Institute
+    link: https://s41m1r.github.io
+
+
 - country: India
   entries:
   - last_name: Swain
