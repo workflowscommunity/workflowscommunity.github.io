@@ -13,3 +13,11 @@
     The ELIXIR Research Data Management Kit (RDMkit) is an online guide 
     containing good data management practices applicable to research projects
     in life sciences, including data analysis.
+
+- name: "Workflow duration and task runtimes"
+  url: https://hermes-labs.ai/research/examples/workflow-time/index.html
+  description: |
+    Compare two recorded Nextflow runs from WfCommons. See how excluding
+    zero-second tasks changes the median task runtime in one run and leaves
+    it unchanged in the other. Compare each median with the elapsed time
+    for the whole workflow.
