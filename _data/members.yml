@@ -158,6 +158,23 @@
     institution: Fluminense Federal University
     link: https://www.linkedin.com/in/ovvesley/
 
+  - last_name: Kunstmann
+    first_name: Liliane
+    institution: Universidade Federal Rural do Rio de Janeiro
+    link: https://nevesliliane.github.io/
+
+  - last_name: Sousa Santos
+    first_name: Gustavo Alexandre
+    institution: Fluminense Federal University
+
+  - last_name: Messina Ribeiro
+    first_name: Marcello Willians
+    institution: Fluminense Federal University
+
+  - last_name: Brum
+    first_name: Douglas
+    institution: Fluminense Federal University
+
 
 - country: Canada
   entries:
